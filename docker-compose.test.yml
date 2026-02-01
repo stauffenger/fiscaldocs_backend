@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: "docker.io/library/postgres:14"
+    ports:
+      - "45270:5432"
+    environment:
+      POSTGRES_USER: "automate_test_user"
+      POSTGRES_PASSWORD: "automate_tests_2025_swarmMONGO"
+      POSTGRES_DB: fiscaldocs
+      PGDATA: "/database/data"
+    volumes: 
+      - "/mnt/data/postgres-database-2:/database/"
